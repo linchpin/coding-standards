@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.3](https://github.com/linchpin/coding-standards/compare/v1.3.2...v1.3.3) (2026-12-18)
+
+
+### Miscellaneous Chores
+
+* **deps:** update npm to v12.2.3 ([db37282](https://github.com/linchpin/coding-standards/commit/db37282e4a91017cde90032f5f6767f97d299255))
+* **deps:** update npm to v12.2.3 ([7c57ee5](https://github.com/linchpin/coding-standards/commit/7c57ee50b763824e5ed5fbb63b2de294688d1cdc))
+
 ## [1.3.2](https://github.com/linchpin/coding-standards/compare/v1.3.1...v1.3.2) (2026-10-28)
 
 
